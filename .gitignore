@@ -1,0 +1,38 @@
+﻿venv/
+.env
+__pycache__/
+*.pyc
+*.safetensors
+*.pt
+*.bin
+llm_decoder_model/
+llm_decoder_model_opc_balanced/
+llm_encoder_model/
+llm_encoder_decoder_model/
+vector_db/
+chroma_db/
+venv/
+.env
+__pycache__/
+*.pyc
+*.safetensors
+*.pt
+*.bin
+Module 2/llm_decoder_model/
+Module 2/llm_decoder_model_opc_balanced/
+Module 2/llm_encoder_model/
+Module 2/llm_encoder_decoder_model/
+Module 3/vector_db/
+Module 4/local_ouput/
+Module 4/student_advisor_adapter/
+Module 4/venv/
+**/.env
+**/.env.*
+!.env.example
+*.pem
+*.key
+*.pfx
+*.p12
+__pycache__/
+*.pyc
+.pytest_cache/
